@@ -19,12 +19,18 @@ Docstring: To a short description of the function
 R: TBFilled
 Python: Define a function and also add a short description of using 3 double quotes between the freeform text
 Find the function description using using functionname dot __doc__
-For example
+example: 
 def double(num):
     """Function to double the value"""
     return 2*num
 print(double.__doc__)
 Function to double the value
+
+multiple assignment:
+R: multiple assignment in a single statement is not allowed
+Python: allowed. the following is valid 
+a,b,c = 1, 2.5, "test" 
+
 
 
 Looping Statements:
