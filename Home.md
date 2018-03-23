@@ -86,6 +86,9 @@ ouput:
 (6, 7, 8, 9)
 ()
 
+Strings:
+R: enclosed within single or double quotes
+python: enclosed within single or double . triple quotes for multi line
 
 
 Looping Statements:
