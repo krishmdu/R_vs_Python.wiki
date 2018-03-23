@@ -31,10 +31,22 @@ R: multiple assignment in a single statement is not allowed
 Python: allowed. the following is valid 
 a,b,c = 1, 2.5, "test" 
 
-
 Boolean values:
 R: TRUE, FALSE means 1 and 0 respectively 
 Python: True, False means 1 and 0 respectively 
+
+Special literals:
+R: NULL
+Python: None
+
+Object types:
+R: scalar, vector, matrix, dataframe, list
+Python: scalar, tuple, list, dictionary, set
+examples:
+numbers = (1, 2, 3) #tuple
+fruits = ["apple", "mango", "orange"] #list
+alphabets = {'a':'apple', 'b':'ball', 'c':'cat'} #dictionary
+vowels = {'a', 'e', 'i' , 'o', 'u'} #set
 
 
 Looping Statements:
