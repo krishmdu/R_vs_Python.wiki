@@ -1,18 +1,31 @@
 Welcome to the R_vs_Python wiki!
 In this page you can find compare the code syntax between R and Python. For people who already know one of this program can easily code using the other one.
 
-### Case sensitivity: Both programs are case sensitive !
+Case sensitivity: Both programs are case sensitive !
 
-# Keywords:
-in R:
-Most of the keywords are in lowercase except TRUE, FALSE, NA etc
-in Python:
-All the keywords except True, False and None are in lowercase and they must be written as it is. The list of all the keywords are given below.
+Keywords:
+R: Most of the keywords are in lowercase except TRUE, FALSE, NA etc
+Python: All the keywords except True, False and None are in lowercase and they must be written as it is. The list of all the keywords are given below.
 
-## Multi Line Code:
-R: Don't need a explicit mention for multi line, R automatically finds 
+Multi Line Code:
+R: Don't need a explicit mention for multi line statement, R automatically finds 
 Python: we can make a statement extend over multiple lines with the line continuation character (\)
- 
+
+Code block and Indentation:
+R: use curly braces {} is mandatory t define a block of code and indentation is optional for readability
+Python: indentation is essential to identify the code block 
+
+Docstring: To a short description of the function
+R: TBFilled
+Python: Define a function and also add a short description of using 3 double quotes between the freeform text
+Find the function description using using functionname dot __doc__
+For example
+def double(num):
+    """Function to double the value"""
+    return 2*num
+print(double.__doc__)
+Function to double the value
+
 
 Looping Statements:
 For Loop in R:
