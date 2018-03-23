@@ -48,6 +48,39 @@ fruits = ["apple", "mango", "orange"] #list
 alphabets = {'a':'apple', 'b':'ball', 'c':'cat'} #dictionary
 vowels = {'a', 'e', 'i' , 'o', 'u'} #set
 
+Check object type and Compare functions:
+R: class(a), is.integer(), is.character() etc
+Python: type(a), isinstance(a, int), isinstance(a, str) etc
+
+Index:
+R: Array index value starts from One 
+example:
+num = c(1,2,3,4,5,6,7,8,9)  # note values are combined using c() 
+print(num[0])
+print(num[1])
+print(num[1:4])
+print(num[0:2])
+print(num[5:])
+print(num[6:0])
+
+Python: Array index value start from Zero
+example:
+num = (1,2,3,4,5,6,7,8,9)  # There is no function invoked like in R
+print(num[0])
+print(num[1])
+print(num[1:4])
+print(num[0:2])
+print(num[5:])
+print(num[6:0])
+ouput:
+1
+2
+(2, 3, 4)
+(1, 2)
+(6, 7, 8, 9)
+()
+
+
 
 Looping Statements:
 For Loop in R:
