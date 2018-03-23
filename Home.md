@@ -32,6 +32,10 @@ Python: allowed. the following is valid
 a,b,c = 1, 2.5, "test" 
 
 
+Boolean values:
+R: TRUE, FALSE means 1 and 0 respectively 
+Python: True, False means 1 and 0 respectively 
+
 
 Looping Statements:
 For Loop in R:
