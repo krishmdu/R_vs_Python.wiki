@@ -58,18 +58,16 @@ example:
 num = c(1,2,3,4,5,6,7,8,9)  # note values are combined using c() 
 > print(num[0])
 numeric(0)                  # array index cannot be zero
-> print(num[1])
-[1] 1
-> print(num[1:4])
-[1] 1 2 3 4
+> print(num[1])             
+[1] 1                       # fetching the first array item
+> print(num[1:4])       
+[1] 1 2 3 4                 # fetching the first array item
 > print(num[0:2])
 [1] 1 2
-> print(num[5:])
+> print(num[5:])            # end value is a must unlike python
 Error: unexpected ']' in "print(num[5:]"
-> print(num[6:0])
-[1] 6 5 4 3 2 1
-
-
+> print(num[6:0])          
+[1] 6 5 4 3 2 1             # prints in reverse order
 
 Python: Array index value start from Zero
 example:
