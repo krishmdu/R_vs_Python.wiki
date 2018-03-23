@@ -9,6 +9,11 @@ Most of the keywords are in lowercase except TRUE, FALSE, NA etc
 in Python:
 All the keywords except True, False and None are in lowercase and they must be written as it is. The list of all the keywords are given below.
 
+Multi Line Code:
+R: Don't need a explicit mention for multi line, R automatically finds 
+Python: we can make a statement extend over multiple lines with the line continuation character (\)
+ 
+
 Looping Statements:
 For Loop in R:
 for(i in 1:10){
