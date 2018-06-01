@@ -3,7 +3,7 @@ In this page you can find the equivalent code syntax between R and Python. For p
 
 **Case sensitivity:** Both programs are case sensitive !
 
-** package library: **
+**Package library:**
 R: 
 .libPaths() - to get the list of libs containing R packages
 .libPaths(.libPaths(), "<new-lib>") - to add new-lib for package 
