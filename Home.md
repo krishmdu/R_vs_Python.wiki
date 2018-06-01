@@ -1,21 +1,21 @@
 Welcome to the R_vs_Python wiki!
-In this page you can find compare the code syntax between R and Python. For people who already know one of this program can easily code using the other one.
+In this page you can find the equivalent code syntax between R and Python. For people who already know one of this program can easily code using the other one.
 
-Case sensitivity: Both programs are case sensitive !
+**Case sensitivity:** Both programs are case sensitive !
 
-Keywords:
+**Keywords:**
 R: Most of the keywords are in lowercase except TRUE, FALSE, NA etc
-Python: All the keywords except True, False and None are in lowercase and they must be written as it is. The list of all the keywords are given below.
+Python: All the keyword are in lowercase except True, False and None and they must be written as it is. The list of all the keywords are given below.
 
-Multi Line Code:
+**Multi Line Code:**
 R: Don't need a explicit mention for multi line statement, R automatically finds 
-Python: we can make a statement extend over multiple lines with the line continuation character (\)
+Python: we can make a statement extend over multiple lines with the line continuation character (\) at the end
 
-Code block and Indentation:
+**Code block and Indentation:**
 R: use curly braces {} is mandatory t define a block of code and indentation is optional for readability
 Python: indentation is essential to identify the code block 
 
-Docstring: To a short description of the function
+**Docstring:** To a short description of the function
 R: TBFilled
 Python: Define a function and also add a short description of using 3 double quotes between the freeform text
 Find the function description using using functionname dot __doc__
@@ -26,20 +26,20 @@ def double(num):
 print(double.__doc__)
 Function to double the value
 
-multiple assignment:
+**multiple assignment:**
 R: multiple assignment in a single statement is not allowed
 Python: allowed. the following is valid 
 a,b,c = 1, 2.5, "test" 
 
-Boolean values:
+**Boolean values:**
 R: TRUE, FALSE means 1 and 0 respectively 
 Python: True, False means 1 and 0 respectively 
 
-Special literals:
+**Special literals:**
 R: NULL
 Python: None
 
-Object types:
+**Object types:**
 R: scalar, vector, matrix, dataframe, list
 Python: scalar, tuple, list, dictionary, set
 examples:
@@ -48,11 +48,11 @@ fruits = ["apple", "mango", "orange"] #list
 alphabets = {'a':'apple', 'b':'ball', 'c':'cat'} #dictionary
 vowels = {'a', 'e', 'i' , 'o', 'u'} #set
 
-Check object type and Compare functions:
+**Check object type and Compare functions:**
 R: class(a), is.integer(), is.character() etc
 Python: type(a), isinstance(a, int), isinstance(a, str) etc
 
-Index:
+**Index:**
 R: Array index value starts from One 
 example:
 num = c(1,2,3,4,5,6,7,8,9)  # note values are combined using c() 
@@ -86,15 +86,15 @@ ouput:
 (6, 7, 8, 9)
 ()
 
-Strings:
+**Strings:**
 R: enclosed within single or double quotes
 python: enclosed within single or double . triple quotes for multi line
 
 
-Looping Statements:
-For Loop in R:
+**Looping Statements:**
+R: FoorLoop
 for(i in 1:10){
  print(i)
 }
-For Loop in Python:
+Python: ForLoop
 for i in range(
