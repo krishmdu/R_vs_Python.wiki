@@ -3,6 +3,17 @@ In this page you can find the equivalent code syntax between R and Python. For p
 
 **Case sensitivity:** Both programs are case sensitive !
 
+** package library: **
+R: 
+.libPaths() - to get the list of libs containing R packages
+.libPaths(.libPaths(), "<new-lib>") - to add new-lib for package 
+python: 
+import sys   
+print (sys.path) - - to get the list of libs containing R packages
+
+import sys
+sys.path.append('/home/user/python-libs') - to add new-lib for package
+
 **Keywords:**
 R: Most of the keywords are in lowercase except TRUE, FALSE, NA etc
 Python: All the keyword are in lowercase except True, False and None and they must be written as it is. The list of all the keywords are given below.
