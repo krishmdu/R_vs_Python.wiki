@@ -1,5 +1,5 @@
 Welcome to the R_vs_Python wiki!
-In this page you can find the equivalent code syntax between R and Python. For people who already know one of this program can easily code using the other one.
+In this page you can find the equivalent code syntax between R and Python. For people who already know one of this program can easily code the other one.
 
 **Case sensitivity:** Both programs are case sensitive !
 
