@@ -7,11 +7,12 @@ In this page you can find the equivalent code syntax between R and Python. For p
 |     R is case sensitive                                   |  Python is also case sensitive                            |
 |  **Package library:**                                                                                                 |
 |  .libPaths() - to get the list of libs containing R pkg   | import sys                                                |
-|  .libPaths(.libPaths(), "<new-lib>") to add newlib for pkg| print (sys.path)  to get the list of modules              |
+|  .libPaths(.libPaths(), "<new-lib>")                      | print (sys.path)  to get the list of modules              |
+|   to add newlib for pkg                                   | sys.path.append('/home/user/python-libs') to add new lib  |
 
 
 import sys
-sys.path.append('/home/user/python-libs') - to add new-lib for package
+- to add new-lib for package
 
 **Keywords:**
 R: Most of the keywords are in lowercase except TRUE, FALSE, NA etc
