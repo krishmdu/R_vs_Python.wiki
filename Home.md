@@ -9,7 +9,7 @@ In this page you can find the equivalent code syntax between R and Python. For p
 |  .libPaths() - to get the list of libs containing R pkg   | import sys                                                |
 |  .libPaths(.libPaths(), "<new-lib>")                      | print (sys.path)  # to get the list of modules            |
 |   to add newlib for pkg                                   | sys.path.append('/home/user/python-libs') to add new lib 
-for python modules |
+||for python modules |
 
 import sys
 - to add new-lib for package
